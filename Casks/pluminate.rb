@@ -1,9 +1,9 @@
 cask "pluminate" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.0.12"
-  sha256 arm:   "f8d350f9d4f23322210650522cc81cd81f824da37aa3eda76a4eb734ac11a03a",
-         intel: "d968191014a6544e94a31c12a86679db5c361b145111dc34ea019944ecfa8cf8"
+  version "1.0.13"
+  sha256 arm:   "bb5e6226e77bf370c6b832d774a21ea5728e98cfd07895b83ad424305bf61e1a",
+         intel: "b3a314cd9d9a738fe8462702f3d82c311692f18ead91331c12cddc0e06a5f930"
 
   url "https://github.com/Pluminate/pluminate-ide/releases/download/v#{version}/Pluminate-#{arch}.dmg"
   name "Pluminate"
